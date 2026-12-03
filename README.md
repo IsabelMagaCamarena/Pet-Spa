@@ -122,20 +122,19 @@ El proyecto continuará desarrollándose mediante las siguientes etapas:
 
 ---
 
-## 📂 Contenido del repositorio
-
-```text
-📁 PET-Glam
+📁 Pet-Spa
 │
 ├── 📄 README.md
 │   └── Documentación y descripción del proyecto
 │
-├── 📄 estetica_canina.sql
-│   └── Código SQL de la base de datos
+├── 📄 01_DDL_Esquema_y_Alter.sql
+│   └── Creación y modificación de la estructura de la base de datos
 │
-└── 📁 Evidencias
-    └── Capturas de ejecución y validación en MySQL Workbench
-```
+├── 📄 02_DML_Datos_y_Consultas.sql
+│   └── Inserción, manipulación y consultas de datos
+│
+└── 📄 Proyecto Final Integrador Avance 1.pdf
+    └── Reporte de avance 1 con el desarrollo y las capturas del proyecto
 
 ---
 
