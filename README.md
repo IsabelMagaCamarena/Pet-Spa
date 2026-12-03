@@ -1,48 +1,106 @@
-# 🐾 Estética Canina a Domicilio
+# 🐾 PET Glam – Sistema de Gestión para Estética Canina a Domicilio
 
-> 🐶 **Base de datos para la gestión y administración de un servicio de estética canina a domicilio.**
+> **Diseño e implementación de una base de datos relacional para la administración de servicios de estética canina a domicilio y venta de productos para mascotas.**
 
 ---
 
 ## 🐶 ¿En qué consiste este proyecto?
 
-Este proyecto consiste en el diseño y desarrollo de una **base de datos para una estética canina a domicilio**, creada con el propósito de organizar y administrar de manera eficiente la información relacionada con los servicios de grooming para mascotas.
+PET Glam es un proyecto de diseño e implementación de una base de datos relacional para una estética canina que ofrece servicios de grooming a domicilio.
 
-La base de datos permitirá llevar un mejor control de los **clientes, mascotas, servicios, citas y domicilios**, facilitando la administración de la información y permitiendo consultar los datos de manera rápida y sencilla.
+Su propósito es organizar y administrar la información relacionada con las operaciones del negocio, facilitando el registro de clientes, mascotas, servicios, citas, productos y ventas.
+
+La base de datos permite centralizar la información y mantener relaciones entre los diferentes registros, facilitando su consulta, administración y seguimiento.
 
 ---
 
 ## 🎯 Objetivo del proyecto
 
-El objetivo principal es desarrollar una base de datos que permita **organizar, almacenar y administrar la información de una estética canina que ofrece sus servicios directamente en el domicilio de los clientes**.
+Diseñar e implementar una base de datos relacional que permita organizar, almacenar y administrar la información operativa de PET Glam, aplicando los conocimientos adquiridos en la materia de bases de datos.
 
-Con este proyecto se busca aplicar los conocimientos adquiridos sobre:
+Mediante este proyecto se busca:
 
-- 🗄️ Bases de datos
-- 💻 Lenguaje SQL
-- 📋 Creación de tablas
-- 🔗 Relaciones entre tablas
-- 🔐 Restricciones de datos
-- 📊 Organización de información
+- 🗄️ Diseñar e implementar un esquema de base de datos relacional.
+- 📋 Crear tablas con sus respectivas claves primarias y foráneas.
+- 🔗 Establecer relaciones entre las diferentes entidades.
+- 🔐 Implementar restricciones para mantener la integridad de los datos.
+- 💻 Manipular información mediante sentencias SQL.
+- 📊 Realizar consultas para obtener información y generar reportes.
+- 🧾 Administrar registros de servicios, citas, productos y ventas.
 
 ---
 
-## ✨ Información que se administrará
+## ✨ Módulos de la base de datos
 
-🐕 **Mascotas**  
-Información de los perros que reciben el servicio.
+La base de datos contempla los siguientes módulos:
 
-👤 **Clientes**  
-Datos de los propietarios de las mascotas.
+🐕 **Clientes y mascotas**
 
-✂️ **Servicios**  
-Servicios disponibles, como baño, corte, secado y limpieza.
+Registro de los propietarios y sus mascotas, incluyendo información de contacto, raza, tamaño, peso y características relevantes.
 
-📅 **Citas**  
-Información sobre las citas programadas y los servicios solicitados.
+✂️ **Servicios**
 
-🏠 **Domicilios**  
-Direcciones donde se realizarán los servicios de estética canina.
+Catálogo de servicios de estética canina, con descripción, precio, duración y disponibilidad.
+
+📅 **Citas**
+
+Administración de citas programadas, incluyendo fecha, horario, dirección del servicio, estilista asignado y estado de la cita.
+
+🧴 **Productos e inventario**
+
+Registro de productos para mascotas, categorías, precios de venta y existencias disponibles.
+
+💰 **Ventas**
+
+Registro de las operaciones de venta, métodos de pago, subtotales, descuentos, IVA y totales.
+
+🧾 **Detalle de ventas**
+
+Registro de los productos o servicios asociados a cada venta, incluyendo cantidades, precios e importes.
+
+---
+
+## 🛠️ Tecnologías y herramientas utilizadas
+
+| Tecnología | Uso |
+|---|---|
+| MySQL | Sistema gestor de base de datos |
+| SQL | Lenguaje para crear, modificar y consultar datos |
+| MySQL Workbench | Administración y ejecución de scripts SQL |
+| GitHub | Control de versiones y alojamiento del repositorio |
+
+---
+
+## 📚 Desarrollo del proyecto por unidades
+
+### Unidad 1 – Diseño y creación del esquema (DDL)
+
+- Creación de la base de datos `pet_glam`.
+- Definición de nueve tablas.
+- Configuración de claves primarias y foráneas.
+- Definición de tipos de datos y restricciones.
+- Implementación del motor de almacenamiento InnoDB.
+- Modificación de estructuras mediante ALTER TABLE.
+
+### Unidad 2 – Manipulación de datos y consultas (DML)
+
+- Inserción de datos de prueba mediante INSERT.
+- Validación de registros mediante SELECT.
+- Consultas de relación entre tablas utilizando INNER JOIN.
+- Uso de funciones de agregación COUNT, SUM y AVG.
+- Agrupación de información mediante GROUP BY.
+- Ordenamiento de resultados mediante ORDER BY.
+- Filtrado de grupos mediante HAVING.
+- Análisis de ventas, métodos de pago y gastos por cliente.
+
+### Unidades posteriores
+
+El proyecto continuará desarrollándose mediante las siguientes etapas:
+
+- Administración de usuarios, roles y privilegios.
+- Control de transacciones y niveles de aislamiento.
+- Implementación de funciones, procedimientos almacenados y triggers.
+- Conectividad con una aplicación huésped.
 
 ---
 
@@ -50,21 +108,45 @@ Direcciones donde se realizarán los servicios de estética canina.
 
 **Nombre:** María Isabel Magaña Camarena
 
-**Proyecto:** Base de Datos — Estética Canina a Domicilio Pet Glam
+**Proyecto:** PET Glam – Sistema de Gestión para Estética Canina a Domicilio
+
+**Carrera:** Ingeniería en Sistemas Computacionales
+
+**Institución:** Instituto Tecnológico de Ensenada
 
 **Lenguaje:** SQL
 
-**Plataforma:** GitHub
+**Gestor de base de datos:** MySQL
+
+**Plataforma de repositorio:** GitHub
 
 ---
 
 ## 📂 Contenido del repositorio
 
 ```text
-📁 Estetica-Canina-Domicilio
+📁 PET-Glam
 │
 ├── 📄 README.md
 │   └── Documentación y descripción del proyecto
 │
-└── 📄 estetica_canina.sql
-    └── Código SQL de la base de datos
+├── 📄 estetica_canina.sql
+│   └── Código SQL de la base de datos
+│
+└── 📁 Evidencias
+    └── Capturas de ejecución y validación en MySQL Workbench
+```
+
+---
+
+## 📌 Estado actual del proyecto
+
+**Unidades 1 y 2: Desarrollo documentado.**
+
+Se cuenta con la estructura inicial de la base de datos, la inserción de datos de prueba y consultas para verificar y analizar la información.
+
+El desarrollo continuará con las siguientes unidades hasta completar los requerimientos del proyecto integrador.
+
+---
+
+*PET Glam – Sistema de gestión para estética canina a domicilio y venta de productos para mascotas.*
