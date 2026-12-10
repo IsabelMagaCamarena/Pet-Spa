@@ -123,23 +123,16 @@ El proyecto continuará desarrollándose mediante las siguientes etapas:
 ---
 
 ## 📂 Contenido del repositorio
-
-```text
-📁 Pet-Spa
-│
-├── 📄 README.md
-│   └── Documentación y descripción del proyecto
-│
-├── 📄 01_DDL_Esquema_y_Alter.sql
-│   └── Creación y modificación de la estructura de la base de datos
-│
-├── 📄 02_DML_Datos_y_Consultas.sql
-│   └── Inserción, manipulación y consultas de datos
-│
-└── 📄 Proyecto Final Integrador Avance 1.pdf
-    └── Reporte de Avance 1 con el desarrollo y las capturas del proyecto
-```
----
+Pet-Spa/
+├── README.md
+├── 01_DDL_Esquema_y_Alter.sql
+├── 02_DML_Datos_y_Consultas.sql
+├── 03_Seguridad_Roles_Usuarios.sql
+├── 04_Concurrencia_transacciones_*.sql
+├── 05_SQL_Procedural.sql
+├── 06_Conectividad.sql
+├── Proyecto Final Integrador .pdf
+└── Proyecto Final Integrador Avance*.pdf
 
 ## 📌 Estado actual del proyecto
 
